@@ -1,6 +1,4 @@
-# Getting Started
-
-## Dependencies 
+# Dependencies 
 
 To build and use EAC-y, you will need:
 
@@ -13,13 +11,13 @@ edit your code, as well as the `termdebug`  plugin  for  Vim
 (should be part of a standard Vim  installation  from  major
 distros). 
 
-## Get the Files
+# Get the Files
 
 Simply clone the repository:
 
     git clone https://github.com/DeltaBoyBZ/eacy
 
-## Build and Install 
+# Build and Install 
 
 Build all the binary target and install to `/usr/local`: 
 
@@ -30,7 +28,7 @@ Then configure GDB and Vim:
 
     ./configure.sh
 
-## Test Example 
+# Test Example 
 
 **NOTE:** This example assumes you have Vim, and are using
 the EAC-y Vim plugin. 
